@@ -1,0 +1,14 @@
+# sistema
+.DS_Store
+# credenciais e configuração privada — NUNCA versionar
+eh-config.php
+site/app/config.local.php
+# dados gerados em execução
+site/app/storage/logs/*
+site/app/storage/ratelimit/*
+site/app/storage/sessions/*
+!site/app/storage/**/.gitkeep
+# pacotes gerados e ambientes
+dist/
+.venv/
+__pycache__/

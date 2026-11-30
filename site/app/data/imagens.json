@@ -1,0 +1,281 @@
+{
+ "fotos": {
+  "artes-mao-na-massa": {
+   "w": 1950,
+   "h": 2600,
+   "widths": [
+    480,
+    800,
+    1200,
+    1800
+   ]
+  },
+  "ballet": {
+   "w": 2600,
+   "h": 1733,
+   "widths": [
+    480,
+    800,
+    1200,
+    1800
+   ]
+  },
+  "biblioteca": {
+   "w": 2600,
+   "h": 1733,
+   "widths": [
+    480,
+    800,
+    1200,
+    1800
+   ]
+  },
+  "blog-adaptacao-bercario": {
+   "w": 1024,
+   "h": 1536,
+   "widths": [
+    480,
+    800,
+    1024
+   ]
+  },
+  "capoeira": {
+   "w": 1950,
+   "h": 2600,
+   "widths": [
+    480,
+    800,
+    1200,
+    1800
+   ]
+  },
+  "fachada-escola": {
+   "w": 1448,
+   "h": 1086,
+   "widths": [
+    480,
+    800,
+    1200,
+    1448
+   ]
+  },
+  "historia-anos-80": {
+   "w": 2600,
+   "h": 2073,
+   "widths": [
+    480,
+    800,
+    1200,
+    1800
+   ]
+  },
+  "parque-criancas-brincando": {
+   "w": 2600,
+   "h": 1733,
+   "widths": [
+    480,
+    800,
+    1200,
+    1800
+   ]
+  },
+  "parque-escalada": {
+   "w": 2600,
+   "h": 1733,
+   "widths": [
+    480,
+    800,
+    1200,
+    1800
+   ]
+  },
+  "parque-professora-criancas": {
+   "w": 2600,
+   "h": 1733,
+   "widths": [
+    480,
+    800,
+    1200,
+    1800
+   ]
+  },
+  "solarium": {
+   "w": 2600,
+   "h": 1733,
+   "widths": [
+    480,
+    800,
+    1200,
+    1800
+   ]
+  }
+ },
+ "marca": {
+  "logo-horizontal": {
+   "w": 720,
+   "h": 228
+  },
+  "logo-horizontal-negativo": {
+   "w": 720,
+   "h": 228
+  },
+  "logo-selo": {
+   "w": 560,
+   "h": 560
+  },
+  "simbolo-branco": {
+   "w": 274,
+   "h": 289
+  }
+ },
+ "elementos": {
+  "circulo-laranja": {
+   "w": 480,
+   "h": 480
+  },
+  "circulo-vermelho": {
+   "w": 480,
+   "h": 480
+  },
+  "circulo-amarelo": {
+   "w": 480,
+   "h": 480
+  },
+  "circulo-roxo": {
+   "w": 480,
+   "h": 480
+  },
+  "circulo-rosa": {
+   "w": 480,
+   "h": 480
+  },
+  "anel-fino-amarelo": {
+   "w": 480,
+   "h": 480
+  },
+  "anel-fino-roxo": {
+   "w": 480,
+   "h": 480
+  },
+  "anel-fino-rosa": {
+   "w": 480,
+   "h": 480
+  },
+  "anel-fino-laranja": {
+   "w": 480,
+   "h": 480
+  },
+  "anel-fino-vermelho": {
+   "w": 480,
+   "h": 480
+  },
+  "anel-amarelo": {
+   "w": 480,
+   "h": 480
+  },
+  "anel-roxo": {
+   "w": 480,
+   "h": 480
+  },
+  "anel-rosa": {
+   "w": 480,
+   "h": 480
+  },
+  "anel-laranja": {
+   "w": 480,
+   "h": 480
+  },
+  "anel-vermelho": {
+   "w": 480,
+   "h": 480
+  },
+  "meio-anel-vermelho": {
+   "w": 480,
+   "h": 960
+  },
+  "meio-anel-laranja": {
+   "w": 480,
+   "h": 960
+  },
+  "meio-anel-amarelo": {
+   "w": 480,
+   "h": 960
+  },
+  "meio-anel-rosa": {
+   "w": 480,
+   "h": 960
+  },
+  "meio-anel-roxo": {
+   "w": 480,
+   "h": 960
+  },
+  "borboleta-amarela": {
+   "w": 480,
+   "h": 507
+  },
+  "borboleta-laranja": {
+   "w": 480,
+   "h": 507
+  },
+  "borboleta-rosa": {
+   "w": 480,
+   "h": 507
+  },
+  "borboleta-roxa": {
+   "w": 480,
+   "h": 507
+  },
+  "borboleta-vermelha": {
+   "w": 480,
+   "h": 507
+  },
+  "ondas-amarelas": {
+   "w": 1200,
+   "h": 224
+  },
+  "ondas-brancas": {
+   "w": 1200,
+   "h": 224
+  },
+  "ondas-laranjas": {
+   "w": 1200,
+   "h": 224
+  },
+  "ondas-pretas": {
+   "w": 1200,
+   "h": 224
+  },
+  "ondas-rosas": {
+   "w": 1200,
+   "h": 224
+  },
+  "ondas-roxas": {
+   "w": 1200,
+   "h": 224
+  },
+  "ondas-vermelhas": {
+   "w": 1200,
+   "h": 224
+  },
+  "padrao-amarelo": {
+   "w": 800,
+   "h": 825
+  },
+  "padrao-laranja": {
+   "w": 800,
+   "h": 791
+  },
+  "padrao-rosa": {
+   "w": 800,
+   "h": 791
+  },
+  "padrao-roxo": {
+   "w": 800,
+   "h": 791
+  },
+  "padrao-vermelho": {
+   "w": 800,
+   "h": 825
+  }
+ }
+}
