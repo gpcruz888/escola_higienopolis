@@ -480,4 +480,16 @@
       });
     });
   }
+
+  /* ---------------------------------------------------- fotos: deslocamento sutil seguindo o mouse */
+  if (!reduzMovimento && window.matchMedia('(hover: hover)').matches) {
+    document.addEventListener('pointermove', function (e) {
+      var f = e.target.closest && e.target.closest('.foto');
+      if (!f) return;
+      var r = f.getBoundingClientRect();
+      var x = (e.clientX - r.left) / r.width - .5, y = (e.clientY - r.top) / r.height - .5;
+      f.style.setProperty('--fx', (x * -14).toFixed(1) + 'px');
+      f.style.setProperty('--fy', (y * -14).toFixed(1) + 'px');
+    }, { passive: true });
+  }
 })();

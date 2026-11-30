@@ -56,6 +56,7 @@ $org = [
 <script src="<?= e(asset('js/site.js')) ?>" defer></script>
 </head>
 <body data-tema="<?= e($tema) ?>">
+<?= partial('carregamento') ?>
 <a class="pular" href="#conteudo">Pular para o conteúdo</a>
 <?= partial('header') ?>
 <main id="conteudo" tabindex="-1">

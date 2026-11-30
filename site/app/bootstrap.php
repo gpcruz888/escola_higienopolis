@@ -5,7 +5,16 @@ defined('EH_ROOT') || exit;
 
 define('EH_APP', EH_ROOT . '/app');
 define('EH_CONTENT', EH_ROOT . '/conteudo');
-define('EH_STORAGE', EH_APP . '/storage');
+// Pasta gravável (logs, limite de envios, sessões). Na Vercel o disco é somente leitura,
+// então usa o diretório temporário; EH_STORAGE_PATH permite definir outro caminho.
+$ehStorage = getenv('EH_STORAGE_PATH') ?: (getenv('VERCEL') ? sys_get_temp_dir() . '/eh-storage' : EH_APP . '/storage');
+define('EH_STORAGE', rtrim($ehStorage, '/'));
+foreach (['logs', 'ratelimit', 'sessions'] as $ehSub) {
+    if (!is_dir(EH_STORAGE . '/' . $ehSub)) {
+        @mkdir(EH_STORAGE . '/' . $ehSub, 0775, true);
+    }
+}
+unset($ehStorage, $ehSub);
 
 mb_internal_encoding('UTF-8');
 date_default_timezone_set('America/Sao_Paulo');
