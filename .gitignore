@@ -12,3 +12,5 @@ site/app/storage/sessions/*
 dist/
 .venv/
 __pycache__/
+# saída de build da Vercel
+public/

@@ -1,8 +1,9 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "framework": null,
-  "buildCommand": "",
-  "outputDirectory": "site",
+  "installCommand": "",
+  "buildCommand": "rm -rf public && mkdir -p public && cp -R site/assets public/assets",
+  "outputDirectory": "public",
   "functions": {
     "api/index.php": {
       "runtime": "vercel-php@0.7.3",
@@ -10,9 +11,7 @@
     }
   },
   "routes": [
-    { "src": "/(app|conteudo)(/.*)?", "dest": "/api/index.php" },
-    { "src": "/(.*/)?\\.[^/]*", "dest": "/api/index.php" },
-    { "src": "/.*\\.(php|md|log|json|ini|sh|py|dist|sample)$", "dest": "/api/index.php" },
+    { "src": "/assets/.*\\.(php|md|json|ini|sh|py)$", "dest": "/api/index.php" },
     { "handle": "filesystem" },
     { "src": "/(.*)", "dest": "/api/index.php" }
   ]
