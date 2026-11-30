@@ -7,6 +7,6 @@
     <?php if ($cat): ?><a class="etiqueta etiqueta--<?= e($cat['cor']) ?>" href="<?= e(Blog::url($cat['slug'])) ?>"><?= e($cat['nome']) ?></a><?php endif ?>
     <h3 class="post-card__titulo"><a href="<?= e(url('blog/' . $p['slug'])) ?>"><?= e($p['titulo']) ?></a></h3>
     <p><?= e($p['descricao']) ?></p>
-    <p class="post-card__meta"><?= $p['data'] ? e(data_extenso($p['data'])) . ' · ' : '' ?><?= (int) $p['leitura'] ?> min de leitura</p>
+    <p class="post-card__meta"><?= icon('clock', 'icon icon--sm') ?><?= $p['data'] ? e(data_extenso($p['data'])) . ' · ' : '' ?><?= (int) $p['leitura'] ?> min de leitura</p>
   </div>
 </article>

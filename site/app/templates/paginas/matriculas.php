@@ -10,15 +10,7 @@
         <li><span class="passos__num"><?= $i + 1 ?></span><p><?= t($p) ?></p></li>
         <?php endforeach ?>
       </ol>
-      <div class="cartao-whats" data-reveal>
-        <h3><?= e($c['whatsapp']['titulo']) ?></h3>
-        <p><?= t($c['whatsapp']['texto']) ?></p>
-        <a class="btn btn--whats" href="<?= e(whatsapp_url('Olá! Gostaria de informações sobre matrículas na Escola Higienópolis.')) ?>" target="_blank" rel="noopener"><?= icon('whatsapp', 'icon icon--sm') ?> <?= e($c['whatsapp']['botao']) ?></a>
-        <ul class="contato-lista contato-lista--compacta">
-          <li><?= icon('mail') ?><a href="mailto:<?= e(site('contato.email')) ?>"><?= e(site('contato.email')) ?></a></li>
-          <li><?= icon('pin') ?><span><?= e(site('endereco.linha')) ?></span></li>
-        </ul>
-      </div>
+      <?= partial('cartao-contato', ['w' => $c['whatsapp'], 'msg' => 'Olá! Gostaria de informações sobre matrículas na Escola Higienópolis.', 'itens' => ['email', 'endereco']]) ?>
     </aside>
     <div class="form-layout__form" data-reveal>
       <?= partial('form', ['id' => 'matricula', 'volta' => 'matriculas']) ?>

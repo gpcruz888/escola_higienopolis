@@ -18,12 +18,13 @@ return [
     ],
     'espacos' => [
         'titulo' => 'Espaços pensados para os bebês',
+        // cada item: cor (rosa|roxo|amarelo|laranja|vermelho), 'foto' opcional ou 'elemento' gráfico da marca
         'itens' => [
-            ['titulo' => 'Sala de Estimulação', 'texto' => 'Projetada para proporcionar a interação dos bebês com diversos estímulos que favorecem seu desenvolvimento: cores, sons, formas, espelhos, imagens e texturas.'],
-            ['titulo' => 'Sala do Sono', 'texto' => 'Um ambiente tranquilo e seguro para o descanso dos bebês, equipado com berços individuais confortáveis e iluminação suave. O espaço é monitorado de perto para assegurar o bem-estar durante o repouso.'],
-            ['titulo' => 'Solarium', 'texto' => 'Área exclusiva para os bebês com piso emborrachado e brinquedos adequados à faixa etária, para momentos seguros ao ar livre.'],
-            ['titulo' => 'Alimentação saudável', 'texto' => 'No berçário, a alimentação é oferecida de acordo com as necessidades de cada fase do desenvolvimento. Após os 6 meses, as crianças recebem uma alimentação balanceada que complementa o leite materno ou fórmula, conforme orientação dos pais. Os cardápios são elaborados por nutricionistas, respeitando as particularidades e restrições alimentares de cada bebê.'],
-            ['titulo' => 'Espaço para carrinhos', 'texto' => 'Na entrada da escola, há uma área exclusiva para o estacionamento de carrinhos de bebê, incentivando que as famílias cheguem caminhando, de bicicleta ou patinete — uma iniciativa que faz parte do nosso compromisso com o meio ambiente e com hábitos mais saudáveis.'],
+            ['cor' => 'rosa', 'elemento' => 'anel-amarelo', 'titulo' => 'Sala de Estimulação', 'texto' => 'Projetada para proporcionar a interação dos bebês com diversos estímulos que favorecem seu desenvolvimento: cores, sons, formas, espelhos, imagens e texturas.'],
+            ['cor' => 'roxo', 'elemento' => 'meio-anel-amarelo', 'titulo' => 'Sala do Sono', 'texto' => 'Um ambiente tranquilo e seguro para o descanso dos bebês, equipado com berços individuais confortáveis e iluminação suave. O espaço é monitorado de perto para assegurar o bem-estar durante o repouso.'],
+            ['cor' => 'amarelo', 'foto' => 'solarium', 'foto_alt' => 'Solarium com piso emborrachado e brinquedos de madeira', 'titulo' => 'Solarium', 'texto' => 'Área exclusiva para os bebês com piso emborrachado e brinquedos adequados à faixa etária, para momentos seguros ao ar livre.'],
+            ['cor' => 'laranja', 'elemento' => 'borboleta-amarela', 'titulo' => 'Alimentação saudável', 'texto' => 'No berçário, a alimentação é oferecida de acordo com as necessidades de cada fase do desenvolvimento. Após os 6 meses, as crianças recebem uma alimentação balanceada que complementa o leite materno ou fórmula, conforme orientação dos pais. Os cardápios são elaborados por nutricionistas, respeitando as particularidades e restrições alimentares de cada bebê.'],
+            ['cor' => 'vermelho', 'elemento' => 'anel-rosa', 'titulo' => 'Espaço para carrinhos', 'texto' => 'Na entrada da escola, há uma área exclusiva para o estacionamento de carrinhos de bebê, incentivando que as famílias cheguem caminhando, de bicicleta ou patinete — uma iniciativa que faz parte do nosso compromisso com o meio ambiente e com hábitos mais saudáveis.'],
         ],
     ],
     'blog' => 'adaptacao-ao-bercario',

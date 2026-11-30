@@ -17,9 +17,7 @@ $contraste = $cores[$tema] ?? 'amarelo';
           <?php endforeach ?>
         </ol>
       </nav>
-      <?php elseif (!empty($h['kicker'])): ?>
-      <p class="kicker" data-reveal><?= e($h['kicker']) ?></p>
-      <?php endif ?>
+      <?php endif /* sobretítulo (kicker) não é exibido por decisão de design */ ?>
       <h1 class="hero-int__titulo" data-reveal><?= t($h['titulo']) ?></h1>
       <?php if (!empty($h['texto'])): ?>
       <div class="hero-int__lead" data-reveal><?= paragrafos($h['texto']) ?></div>

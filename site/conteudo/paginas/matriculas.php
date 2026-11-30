@@ -27,6 +27,6 @@ return [
     'whatsapp' => [
         'titulo' => 'Prefere falar com a gente agora?',
         'texto' => 'Entre em contato pelo WhatsApp ou telefone e tire todas as suas dúvidas diretamente com nossa equipe.',
-        'botao' => 'CHAMAR NO WHATSAPP — +55 11 3120.4892',
+        'botao' => 'Chamar no WhatsApp',
     ],
 ];

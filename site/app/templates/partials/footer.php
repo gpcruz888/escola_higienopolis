@@ -1,5 +1,4 @@
 <footer class="rodape">
-  <img class="rodape__ondas" src="<?= e(url('assets/img/elementos/ondas-amarelas.webp')) ?>" alt="" aria-hidden="true" width="1200" height="226" loading="lazy">
   <div class="container rodape__grade">
     <div class="rodape__marca">
       <a href="<?= e(url('')) ?>" aria-label="Escola Higienópolis — página inicial"><?= logo('logo-horizontal-negativo', 'rodape__logo', false) ?></a>
